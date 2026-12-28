@@ -2,7 +2,7 @@
 
 Runs 12 V LED house lamps from a 100 Ah gel battery through an XY-SK120 buck-boost converter, with an ESP32 web dashboard.
 
-![Dashboard (sample data)](docs/dashboard.png)
+![Dashboard (sample data)](esp32-sk120-lighting-controller/docs/dashboard.png)
 
 ## Features
 - Stable output while the battery voltage changes (7-18 V adjustable, keep about 12-13 V for 12 V lamps)
