@@ -14,7 +14,7 @@ Runs 12 V LED house lamps from a 100 Ah gel battery through an XY-SK120 buck-boo
 - ESP32 speed selector (80 / 240 MHz)
 
 ## Wiring
-![Wiring diagram](docs/wiring.svg)
+![Wiring diagram](esp32-sk120-lighting-controller/docs/wiring.svg)
 
 | From | To |
 |---|---|
